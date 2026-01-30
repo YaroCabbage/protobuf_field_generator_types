@@ -1,0 +1,73 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format width=80
+
+// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies
+
+// **************************************************************************
+// ProtoFieldGenerator
+// **************************************************************************
+
+import 'package:protobuf_field_generator_types/protobuf_field_generator_types.dart';
+import 'dart:core' as $core;
+import 'package:a/status.pb.dart';
+
+extension StatusFieldFields on StatusField {
+  $StatusFieldNames get names => $StatusFieldNames();
+}
+
+class $StatusFieldNames {
+  final $core.String parentProto3Path;
+  final $core.String parentTagNumberPath;
+
+  const $StatusFieldNames({
+    this.parentProto3Path = '',
+    this.parentTagNumberPath = '',
+  });
+
+  $Field get id => $Field(
+        parentProto3Path: parentProto3Path,
+        parentTagNumberPath: parentTagNumberPath,
+        proto3Name: 'id',
+        tagNumber: -1,
+      );
+
+  $Field get executionServerId => $Field(
+        parentProto3Path: parentProto3Path,
+        parentTagNumberPath: parentTagNumberPath,
+        proto3Name: 'executionServerId',
+        tagNumber: -1,
+      );
+
+  $StatusProgressNames get progress => $StatusProgressNames(
+        parentProto3Path: '${parentProto3Path}progress.',
+        parentTagNumberPath: '${parentTagNumberPath}-1.',
+      );
+}
+
+extension StatusProgressFields on StatusProgress {
+  $StatusProgressNames get names => $StatusProgressNames();
+}
+
+class $StatusProgressNames {
+  final $core.String parentProto3Path;
+  final $core.String parentTagNumberPath;
+
+  const $StatusProgressNames({
+    this.parentProto3Path = '',
+    this.parentTagNumberPath = '',
+  });
+
+  $Field get current => $Field(
+        parentProto3Path: parentProto3Path,
+        parentTagNumberPath: parentTagNumberPath,
+        proto3Name: 'current',
+        tagNumber: -1,
+      );
+
+  $Field get total => $Field(
+        parentProto3Path: parentProto3Path,
+        parentTagNumberPath: parentTagNumberPath,
+        proto3Name: 'total',
+        tagNumber: -1,
+      );
+}

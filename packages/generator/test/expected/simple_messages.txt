@@ -1,0 +1,54 @@
+// GENERATED CODE - DO NOT MODIFY BY HAND
+// dart format width=80
+
+// ignore_for_file: unused_element, deprecated_member_use, deprecated_member_use_from_same_package, use_function_type_syntax_for_parameters, unnecessary_const, avoid_init_to_null, invalid_override_different_default_values_named, prefer_expression_function_bodies
+
+// **************************************************************************
+// ProtoFieldGenerator
+// **************************************************************************
+
+import 'package:protobuf_field_generator_types/protobuf_field_generator_types.dart';
+import 'dart:core' as $core;
+import 'package:a/form_room_preview.pb.dart';
+
+extension FormRoomPreviewFields on FormRoomPreview {
+  $FormRoomPreviewNames get names => $FormRoomPreviewNames();
+}
+
+class $FormRoomPreviewNames {
+  final $core.String parentProto3Path;
+  final $core.String parentTagNumberPath;
+
+  const $FormRoomPreviewNames({
+    this.parentProto3Path = '',
+    this.parentTagNumberPath = '',
+  });
+
+  $Field get id => $Field(
+        parentProto3Path: parentProto3Path,
+        parentTagNumberPath: parentTagNumberPath,
+        proto3Name: 'id',
+        tagNumber: 2,
+      );
+
+  $Field get formRoomId => $Field(
+        parentProto3Path: parentProto3Path,
+        parentTagNumberPath: parentTagNumberPath,
+        proto3Name: 'formRoomId',
+        tagNumber: 3,
+      );
+
+  $Field get htmlPreview => $Field(
+        parentProto3Path: parentProto3Path,
+        parentTagNumberPath: parentTagNumberPath,
+        proto3Name: 'htmlPreview',
+        tagNumber: 4,
+      );
+
+  $Field get statusField => $Field(
+        parentProto3Path: parentProto3Path,
+        parentTagNumberPath: parentTagNumberPath,
+        proto3Name: 'statusField',
+        tagNumber: 5,
+      );
+}

@@ -1,0 +1,1 @@
+const protoFieldsKeyword = '.proto_fields.dart';

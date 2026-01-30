@@ -1,0 +1,10 @@
+# command to run buf generate --include-imports --include-wkt
+# buf generate buf.build/envoyproxy/envoy --include-imports --include-wkt
+# buf generate buf.build/opentelemetry/opentelemetry --include-imports --include-wkt
+version: v2
+plugins:
+  - local: protoc-gen-dart
+    out: ../packages/generator/lib/src/descriptor_models
+    opt: grpc
+    include_imports: true
+    include_wkt: true

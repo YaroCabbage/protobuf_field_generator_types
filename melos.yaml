@@ -1,0 +1,5 @@
+name: protobuf_field_generator_workspace
+sdkPath: .fvm/flutter_sdk
+
+packages:
+  - packages/*

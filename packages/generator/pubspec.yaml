@@ -1,0 +1,22 @@
+name: protobuf_field_generator
+description: A starting point for Dart libraries or applications.
+version: 1.8.2
+# repository: https://github.com/my_org/my_repo
+
+environment:
+  sdk: ">=3.8.0"
+
+# Add regular dependencies here.
+dependencies:
+  build: ^4.0.2
+  source_gen: ^4.0.2
+  analyzer: ^9.0.0
+  protobuf: ^6.0.0
+  fixnum: ^1.1.1
+  change_case: ^2.2.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.3
+  build_runner: ^2.10.1
+  build_test: ^3.5.1
